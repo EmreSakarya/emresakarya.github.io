@@ -324,6 +324,48 @@ section { padding: 100px 0; }
   border-radius: 20px;
 }
 
+.flagship-note { color: var(--text-dim); font-size: .8rem; margin: -8px 0 18px; }
+
+/* group quick links above the project groups */
+.group-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: -24px 0 56px; }
+.group-nav a {
+  font-size: .85rem;
+  color: var(--text-dim);
+  padding: 7px 16px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--bg-card);
+  transition: color .2s, border-color .2s;
+}
+.group-nav a:hover { color: var(--text); border-color: var(--accent); }
+.project-group { scroll-margin-top: 90px; }
+
+/* "New" marker and link row on project cards */
+.project-header h3 { flex: 1; }
+.badge-new {
+  flex-shrink: 0;
+  font-family: 'Fira Code', monospace;
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 20px;
+  color: #fff;
+  background: var(--accent);
+}
+.project-card.is-new { border-color: rgba(231,76,60,.55); }
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.card-links a { font-size: .85rem; font-weight: 500; color: var(--text); transition: color .2s; }
+.card-links a:hover { color: var(--accent-soft); }
+
 /* ===== FLAGSHIP: COREFORGE ===== */
 #coreforge { padding: 90px 0 100px; }
 .nav-flag { color: var(--accent-soft) !important; font-weight: 600; }
