@@ -22,7 +22,7 @@ html { scroll-behavior: smooth; }
   z-index: 0;
   pointer-events: none;
 }
-#navbar, #hero, #coreforge, #about, #projects, #contact, footer { position: relative; z-index: 1; }
+#navbar, #hero, #coreforge, #about, #projects, #recognition, #contact, footer { position: relative; z-index: 1; }
 
 body {
   font-family: 'Inter', sans-serif;
